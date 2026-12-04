@@ -1,0 +1,24 @@
+# Credenziali locali degli sketch (vedi secrets.example.h)
+secrets.h
+
+# Node / React
+node_modules/
+build/
+coverage/
+.env*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arduino / PlatformIO
+.pio/
+*.bin
+*.elf
+
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Office lock files
+~$*
